@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="kk" class="rayana-calculator">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Тіктөртбұрыш, шаршы және дөңгелектің ауданы мен периметрін есептеңіз.">
+  <meta name="theme-color" content="#183e30">
+  <title>Геометриялық калькулятор — Райана Махамбаева</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="calculator.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+<div class="rayana-bar">
+  <div class="rayana-bar-inner">
+    <a class="rayana-brand" href="../index.html">Райана Махамбаева</a>
+    <nav class="rayana-tabs" aria-label="Сайт бөлімдері">
+      <a class="rayana-tab" href="../index.html">Портфолио</a>
+      <a class="rayana-tab" href="../healthy-food/index.html"><span lang="en">Healthy Food</span></a>
+      <a class="rayana-tab" href="index.html" aria-current="page">Калькулятор</a>
+    </nav>
+  </div>
+</div>
+  <main class="calc-wrap">
+    <header class="calc-intro">
+      <h1>Геометриялық<br class="calc-title-break"> калькулятор</h1>
+      <p>Фигураны таңдап, ауданын және периметрін есептеңіз.</p>
+    </header>
+
+    <div class="calc-layout">
+      <form id="geometry-form" class="calc-card calc-form" novalidate>
+        <fieldset>
+          <legend>Фигура</legend>
+          <div class="calc-options">
+            <label><input type="radio" name="figure" value="rectangle" checked><span>Тіктөртбұрыш</span></label>
+            <label><input type="radio" name="figure" value="square"><span>Шаршы</span></label>
+            <label><input type="radio" name="figure" value="circle"><span>Дөңгелек</span></label>
+          </div>
+        </fieldset>
+
+        <div class="calc-fields">
+          <div class="calc-field">
+            <label id="dimension-label" for="dimension-one">Ұзындығы (см)</label>
+            <input id="dimension-one" name="dimension-one" type="text" inputmode="decimal" autocomplete="off" aria-describedby="geometry-error" placeholder="Мысалы, 2,5" required>
+          </div>
+          <div class="calc-field" id="width-field">
+            <label for="dimension-two">Ені (см)</label>
+            <input id="dimension-two" name="dimension-two" type="text" inputmode="decimal" autocomplete="off" aria-describedby="geometry-error" placeholder="Мысалы, 3" required>
+          </div>
+        </div>
+
+        <p class="calc-error" id="geometry-error" aria-live="polite"></p>
+        <div class="calc-actions">
+          <button type="submit" id="geometry-submit" disabled>Есептеу</button>
+          <button type="reset">Тазалау</button>
+        </div>
+        <noscript><p>Калькуляторды қолдану үшін JavaScript қосыңыз.</p></noscript>
+      </form>
+
+      <section class="calc-card calc-result" aria-labelledby="result-heading">
+        <div class="calc-diagram" id="geometry-diagram" data-figure="rectangle" aria-hidden="true">
+          <div class="calc-shape"><span class="calc-edge-a">a</span><span class="calc-edge-b">b</span><span class="calc-radius">r</span></div>
+        </div>
+        <p class="calc-formula" id="geometry-formula">S = a × b · P = 2 × (a + b)</p>
+        <h2 id="result-heading">Нәтиже</h2>
+        <dl class="calc-values" aria-live="polite" aria-atomic="true">
+          <div><dt>Ауданы</dt><dd id="geometry-area">—</dd></div>
+          <div><dt id="geometry-perimeter-label">Периметрі</dt><dd id="geometry-perimeter">—</dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

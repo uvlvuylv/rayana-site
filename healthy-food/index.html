@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Таңғы және түскі ас мәзірі, бір порцияның калориясы және тапсырыс үлгісі.">
+  <title>Healthy Food — Пайдалы тағамдар</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top" class="rayana-food">
+  <a class="skip-link" href="#main">Негізгі мазмұнға өту</a>
+<div class="rayana-bar">
+  <div class="rayana-bar-inner">
+    <a class="rayana-brand" href="../index.html">Райана Махамбаева</a>
+    <nav class="rayana-tabs" aria-label="Сайт бөлімдері">
+      <a class="rayana-tab" href="../index.html">Портфолио</a>
+      <a class="rayana-tab" href="index.html" aria-current="page"><span lang="en">Healthy Food</span></a>
+      <a class="rayana-tab" href="../calculator/index.html">Калькулятор</a>
+    </nav>
+  </div>
+</div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" lang="en"><span aria-hidden="true"></span> Healthy Food</a>
+      <nav aria-label="Негізгі мәзір">
+        <a href="#menu">Мәзір</a>
+        <a href="#rules">Ережелер</a>
+        <a class="button button-small" href="#order">Тапсырыс беру</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Пайдалы <br>тағамдар</h1>
+        <p>Таңғы және түскі ас мәзірін қарап, әр порцияның калориясын салыстырыңыз.</p>
+        <a class="button" href="#menu">Мәзірді қарау</a>
+      </div>
+      <figure class="meal-photo">
+        <img src="images/breakfast.webp" alt="Таңғы асқа арналған жидек пен банан қосылған сұлы ботқасы"
+             width="1448" height="1086" fetchpriority="high">
+        <figcaption>Таңғы ас · Жидекті сұлы ботқасы</figcaption>
+      </figure>
+    </section>
+
+    <section id="menu" class="menu-section" aria-labelledby="menu-title">
+      <div class="wrap menu-grid">
+        <div>
+          <h2 id="menu-title">Ас мәзірі</h2>
+          <table aria-describedby="calorie-note">
+            <thead>
+              <tr>
+                <th scope="col">Тағам</th>
+                <th scope="col">Порция</th>
+                <th scope="col">Ккал</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr id="oats">
+                <th scope="row">Жидекті сұлы ботқасы</th><td>250 г</td><td>320</td>
+              </tr>
+              <tr id="yogurt">
+                <th scope="row">Жемісті йогурт</th><td>200 г</td><td>220</td>
+              </tr>
+              <tr id="chicken">
+                <th scope="row">Киноа мен тауық еті</th><td>350 г</td><td>440</td>
+              </tr>
+              <tr id="soup">
+                <th scope="row">Жасымық сорпасы</th><td>300 г</td><td>280</td>
+              </tr>
+            </tbody>
+          </table>
+          <p id="calorie-note" class="note">Калория мәндері бір порцияға шаққанда шамамен берілген.</p>
+        </div>
+        <figure class="meal-photo lunch-photo">
+          <img src="images/lunch.webp" alt="Түскі асқа арналған киноа, грильде піскен тауық еті және көкөністер"
+               width="1448" height="1086">
+          <figcaption>Түскі ас · Киноа мен тауық еті</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap details-grid">
+      <section id="rules" aria-labelledby="rules-title">
+        <h2 id="rules-title">Дұрыс тамақтану ережелері</h2>
+        <ol class="rules-list">
+          <li>Күнделікті ас мәзірін әртүрлі тағаммен толықтырыңыз.</li>
+          <li>Көкөніс пен жемісті күн сайын жеңіз.</li>
+          <li>Тұтас дәнді дақылдар мен бұршақ тұқымдастарды таңдаңыз.</li>
+          <li>Тұзы мен қанты көп тағамдарды шектеңіз.</li>
+        </ol>
+        <p class="note"><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">ДДСҰ ұсынымдары</a></p>
+      </section>
+
+      <section id="order" class="order-card" aria-labelledby="order-title">
+        <h2 id="order-title">Тапсырыс беру</h2>
+        <p id="order-note" class="note">Оқу үлгісі. Тапсырыс нәтижесі осы бетте көрсетіледі.</p>
+        <form id="order-form" aria-describedby="order-note">
+          <div class="fields">
+            <div class="field">
+              <label for="dish">Тағам атауы</label>
+              <select id="dish" name="dish" required>
+                <option value="">Тағамды таңдаңыз</option>
+                <option value="oats">Жидекті сұлы ботқасы</option>
+                <option value="yogurt">Жемісті йогурт</option>
+                <option value="chicken">Киноа мен тауық еті</option>
+                <option value="soup">Жасымық сорпасы</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="quantity">Саны</label>
+              <input id="quantity" name="quantity" type="number" min="1" max="20" step="1"
+                     inputmode="numeric" value="1" required aria-describedby="quantity-hint">
+              <span class="note" id="quantity-hint">1–20 порция</span>
+            </div>
+          </div>
+          <button type="submit" class="button" disabled>Тапсырысты растау</button>
+          <p id="order-result" role="status"></p>
+          <noscript><p class="note">Тапсырыс үлгісін тексеру үшін JavaScript қосыңыз.</p></noscript>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span lang="en">Healthy Food</span>
+      <a href="#top">Бет басына</a>
+    </div>
+  </footer>
+</body>
+</html>
